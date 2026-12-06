@@ -43,7 +43,7 @@ flutter run --dart-define=API_BASE_URL=http://127.0.0.1:8000/api
 The API client defaults to `http://127.0.0.1:8000/api`, so the `--dart-define`
 is only needed when you point the app at another host.
 
-Seeded logins (password `password` for both):
+> **Local demo accounts only:** the seeded credentials below are intended solely for a disposable local development database. Never deploy these accounts or the shared demo password to a live environment; replace/remove demo users and use unique credentials before any public deployment.\n\nSeeded logins (local password `password` for both):
 
 | Role | Email |
 | --- | --- |
